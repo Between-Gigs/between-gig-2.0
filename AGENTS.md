@@ -20,8 +20,8 @@ The light profile relaxes three steps and nothing else:
 | Step | Full | Light |
 |---|---|---|
 | Test first | from T1 | in a customer frontend (this repository) no test first, at any tier; in Company OS itself test first at T3 only |
-| Plan | a short plan at T1, plan mode from T2 | no plan and no approval of one: the coordinator sizes the change and starts |
-| Review rounds | T1 one; T2 and T3 one per lane, then two on the whole change | T1 to T3 exactly one independent review round, on the merged programme branch; no round per lane and no round 2 |
+| Plan | a short plan at T1, plan mode from T2 | no plan and no approval of one: the coordinator sizes the change and starts; a raised decision flag is answered by Anuraag or Justin before the work it decides |
+| Review rounds | T1 one; T2 and T3 one per lane, then two on the whole change | T1 to T3 exactly one independent review round, on the merged programme branch (the change's branch once all its work is in); no round per lane and no round 2 |
 
 - T0 has no review round in either profile.
 - T3 keeps the security review and the auditor pass. At T2 the audit checklist moves into the one round.
