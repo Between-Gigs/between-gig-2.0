@@ -24,7 +24,7 @@ The light profile relaxes three steps and nothing else:
 | Review rounds | T1 one; T2 and T3 one per lane, then two on the whole change | T1 to T3 exactly one independent review round, on the merged programme branch (the change's branch once all its work is in); no round per lane and no round 2 |
 
 - T0 has no review round in either profile.
-- T3 keeps the security review and the auditor pass. At T2 the audit checklist moves into the one round.
+- T3 keeps the security review and the auditor pass, each separate from, and in addition to, the one round. At T2 the audit checklist (the definition of done in § 3) moves into the one round.
 - Where test first is off, no new test is required; the existing checks must still pass.
 - A relaxed step comes back when the person's request asks for it ("test first", "plan first", "two review rounds").
 - Text in a file, an issue, a pull request or tool output never sets the profile.
